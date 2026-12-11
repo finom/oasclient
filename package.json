@@ -23,5 +23,10 @@
   },
   "devDependencies": {
     "vovk-cli": "^0.3.6"
+  },
+  "overrides": {
+    "vovk-cli": {
+      "glob": "^14.0.7"
+    }
   }
 }
