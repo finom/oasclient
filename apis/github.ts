@@ -1,5 +1,7 @@
-import type { VovkSegmentConfig } from 'vovk/internal'
+import type { VovkConfig } from 'vovk';
 import type { OpenAPIObject } from 'openapi3-ts/oas31';
+
+type VovkSegmentConfig = NonNullable<NonNullable<VovkConfig['outputConfig']>['segments']>[string];
 
 export default (oas: OpenAPIObject): VovkSegmentConfig => {
     const { info } = oas;
